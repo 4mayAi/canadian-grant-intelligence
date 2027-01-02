@@ -1,0 +1,55 @@
+[
+  {
+    "source": "CanadaBuys_Carbon_Tenders",
+    "title": "Carbon Capture and Storage Maximum Deployment Rate",
+    "link": "https://canadabuys.canada.ca/tender-opportunities/tender-notice/cb-501-49707933",
+    "date": "2026-12-16T00:00:00Z",
+    "insight": {
+      "linkedin_hook": "⚡ ECCC advances large-scale industrial decarbonization planning by launching a competitive procurement for advanced economic modelling of carbon capture and storage (CCS) deployment rates on power infrastructure across Alberta and Saskatchewan through 2045.",
+      "strategic_value": "* This competitive procurement directly supports industrial emitters navigating federal carbon pricing escalation under the Greenhouse Gas Pollution Pricing Act (GGPPA), where backstop obligations rise toward CAD $170/tonne by 2030, making rigorous long-term CCS economic modeling a critical financial hedging instrument.\n* Deliverables require executing complex economic scenario analyses, capacity constraint evaluations, and deployment trajectories for industrial-scale CCUS infrastructure in western provincial jurisdictions to align with federal emissions-reduction mandates and clean technology capital incentives.\n* **Consulting Pivot:** Position advisory teams to partner with heavy emitters and engineering consortia bidding on this mandate by offering integrated carbon-cost exposure modeling, CCUS-ITC capital-stack structuring under Budget 2026 guidelines, and geological storage optimization frameworks.",
+      "co_bidding_opportunity": "Accredited energy economists, subsurface reservoir engineering firms, and industrial carbon-finance advisory practices.",
+      "mets_category": "Industrial Capture & Procurement",
+      "mets_rationalization": "The tender directly solicits advanced economic modeling for industrial CCS deployment on power plants, aligning with federal carbon pricing benchmarks and capital-intensive capture strategies.",
+      "grounded_fact_ids": [
+        100,
+        102
+      ],
+      "anchor_reference": {
+        "source_name": "Environment and Climate Change Canada (ECCC)",
+        "page_range": "Federal OBPS Industrial Pricing Benchmark",
+        "url": "https://www.canada.ca/en/environment-climate-change/services/climate-change/pricing-pollution-how-it-will-work/output-based-pricing-system.html"
+      },
+      "program_validation_status": null,
+      "export_risk_advisory": null,
+      "macro_sector_trend": null
+    },
+    "closing_date": "2027-01-08T00:00:00Z",
+    "days_until_close": 9,
+    "is_evergreen": false,
+    "province": "National",
+    "province_abbrev": "NAT",
+    "category": "SRV",
+    "category_label": "Services",
+    "description": "Environment and Climate Change Canada requires the services of a supplier to carry out advanced economic modelling to establish the maximum deployment rate of Carbon Capture and Storage (CCS) technology onto power plants in Alberta and Saskatchewan, under the relevant conditions and constraints anticipated during the periods 2026–2035 and 2035–2045, as detailed in the annexed Statement of Work in the bid solicitation.",
+    "type": "Open",
+    "partner_list": [
+      {
+        "name": "Cryptobanking",
+        "link": "https://canadabuys.canada.ca/en/node/preview/1538330"
+      },
+      {
+        "name": "Research25",
+        "link": "https://canadabuys.canada.ca/en/node/preview/1535392"
+      }
+    ],
+    "organization": "Department of the Environment (ECCC )",
+    "solicitation_number": "5000096053",
+    "notice_type": "Request for Proposal",
+    "procurement_method": "Competitive - Open bidding",
+    "selection_criteria": "Highest Technical Merit within a Stipulated Maximum Budget",
+    "trade_agreements": "None",
+    "recommended_playbook": "Standard Competitive Bidding (RFP)",
+    "capture_lane": "Direct Bid",
+    "ecosystem_stage": "general"
+  }
+]
